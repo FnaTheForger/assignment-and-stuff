@@ -15,7 +15,7 @@ const int DENDA_PARKIR_MOBIL   = 15000;
 const int BATAS_LAMA_PARKIR    = 5;
 
 int processTx(int lama, char jenis) {
-    int tarif;
+    int tarif = 0;
 
     if (jenis == 'M' || jenis == 'm') {
         tarif = lama * PARKIR_MOTOR_PER_JAM;
