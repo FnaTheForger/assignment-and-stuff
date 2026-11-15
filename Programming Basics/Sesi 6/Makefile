@@ -9,18 +9,18 @@ BUILD_DIR = build
 
 all:
 	@if not exist $(BUILD_DIR) mkdir $(BUILD_DIR)
-	$(CC) $(CFLAGS) 12046126009_Praktikum3_Kasus1.c -o $(BUILD_DIR)/kasus1.exe
-	$(CC) $(CFLAGS) 12046126009_Praktikum3_Kasus2.c -o $(BUILD_DIR)/kasus2.exe
-	$(CC) $(CFLAGS) 12046126009_Praktikum3_Kasus3.c -o $(BUILD_DIR)/kasus3.exe
-	$(CC) $(CFLAGS) 12046126009_Praktikum3_Kasus4.c -o $(BUILD_DIR)/kasus4.exe
-	$(CC) $(CFLAGS) 12046126009_Praktikum3_Challenge1.c -o $(BUILD_DIR)/challenge1.exe
-	$(CC) $(CFLAGS) 12046126009_Praktikum3_Challenge2.c -o $(BUILD_DIR)/challenge2.exe
-	$(BUILD_DIR)/kasus1.exe
-	$(BUILD_DIR)/kasus2.exe
-	$(BUILD_DIR)/kasus3.exe
-	$(BUILD_DIR)/kasus4.exe
-	$(BUILD_DIR)/challenge1.exe
-	$(BUILD_DIR)/challenge2.exe
+	$(CC) $(CFLAGS) 12046126009_Praktikum3_Kasus1.c -o $(BUILD_DIR)/12046126009_Praktikum3_Kasus1.exe
+	$(CC) $(CFLAGS) 12046126009_Praktikum3_Kasus2.c -o $(BUILD_DIR)/12046126009_Praktikum3_Kasus2.exe
+	$(CC) $(CFLAGS) 12046126009_Praktikum3_Kasus3.c -o $(BUILD_DIR)/12046126009_Praktikum3_Kasus3.exe
+	$(CC) $(CFLAGS) 12046126009_Praktikum3_Kasus4.c -o $(BUILD_DIR)/12046126009_Praktikum3_Kasus4.exe
+	$(CC) $(CFLAGS) 12046126009_Praktikum3_Challenge1.c -o $(BUILD_DIR)/12046126009_Praktikum3_Challenge1.exe
+	$(CC) $(CFLAGS) 12046126009_Praktikum3_Challenge2.c -o $(BUILD_DIR)/12046126009_Praktikum3_Challenge2.exe
+	$(BUILD_DIR)/12046126009_Praktikum3_Kasus1.exe
+	$(BUILD_DIR)/12046126009_Praktikum3_Kasus2.exe
+	$(BUILD_DIR)/12046126009_Praktikum3_Kasus3.exe
+	$(BUILD_DIR)/12046126009_Praktikum3_Kasus4.exe
+	$(BUILD_DIR)/12046126009_Praktikum3_Challenge1.exe
+	$(BUILD_DIR)/12046126009_Praktikum3_Challenge2.exe
 
 build: $(FILE)
 	@if not exist $(BUILD_DIR) mkdir $(BUILD_DIR)
