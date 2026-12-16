@@ -47,4 +47,4 @@ make all
 
 # Caution
 
-The code is include `strrev()`, which cannot be run in Linuz Operating systems.
+The code is include `strrev()`, which cannot be run in Linux Operating systems.
